@@ -5,9 +5,7 @@ date: 2026-12-02T19:56:00.000-07:00
 tags:
   - agm
 ---
-AGM Notice
-
-Amateur Radio Satellites and Systems Canada (AMSAT-CA) will hold its 2026 Annual General Meeting (AGM) on Monday, December 14, 2026, at 6:30 PM Pacific Time (PT) via online teleconference.
+Amateur Radio Satellites and Systems Canada (AMSAT-CA) hereby announces that it will hold its 2026 Annual General Meeting (AGM) on Monday, December 14, 2026, at 6:30 PM Pacific Time (PT) via online teleconference.
 
 All Full and Affiliate members are invited to attend as we review our organizational activities, financial reports, and upcoming initiatives for the year ahead. Please note that while all members are welcome to participate in the discussion, only Full (individual) members in good standing are eligible to vote, and all votes must be cast live during the meeting (absentee voting is not permitted under our bylaws).   
 
